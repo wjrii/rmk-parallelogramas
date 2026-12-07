@@ -1,0 +1,1 @@
+Vial-enabled RMK firmware for a one-off handwired keyboard built around an Alphastagger alphas cluster to fit into a Parallel Sequence case (or probably a Bakeneko65 too).  3D print and other files related to the physical build are int he hardware folder.
