@@ -34,10 +34,18 @@ layers = 3
 
 [[keymap.layer]] # layer 0
 keys = """
-A B C D E F G H I J K L M N O P
-A B C D E F G H I J K L M N O P
-A B C D E F G H I J K L M N O P
-A B C D E F G H I J K L M N O
-A B C D E F G H I J K L
+esc     F1      F2      F3      F4      F5      F6      F7      F8      F9      F10     F11     F12     -       =       bspc
+Tab     Q       W       E       R       T       Y       U       I       O       P       [       ]       7       8       9
+caps    A       S       D       F       G       H       J       K       L       ;       '       ent     4       5       6
+lsft    Z       X       C       V       B       N       M       ,       .       /       rsft            1       2       3
+lctl    lwin    lalt    spc             spc             Left    Down    rght    Up                      0       0       pdot
 """
 
+[[keymap.layer]] # layer 1
+keys = """
+`       _       _       _       _       _       _       _       _       _       _       _       _       _       _       del
+_       _       _       _       _       _       _       _       ins     _       pscr    _       _       _       _       _
+num     _       _       _       _       _       _       _       _       _       _       _       _       _       _       _
+_       _       _       _       _       brk     _       _       _       _       _       \               _       _       _
+_       _       _       _               _               Home    pgdn    End     pgup                    _       _       _
+"""
