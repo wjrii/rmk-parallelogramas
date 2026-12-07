@@ -2,4 +2,4 @@ Vial-enabled RMK firmware for a one-off handwired keyboard built around an Alpha
 
 All files released under the same license as RMK.
 
-![image](26-12-07 10-55-05 7665.jpg)
+![image](26-12-07%2010-55-05%207665.jpg)
