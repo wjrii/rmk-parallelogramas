@@ -14,6 +14,8 @@ col_pins = ["PIN_12", "PIN_13", "PIN_14", "PIN_15", "PIN_26", "PIN_0", "PIN_1", 
 # RMK uses col2row as the default matrix diode direction, if you want to use a row2col matrix, add `row2col = true`
 # row2col = true
 bootmagic = [0, 0] # (row=0, col=0), typically the ESC key
+
+[host]
 unlock_keys = [[0, 0], [0, 1]]  # Keys at (row=0,col=0) and (row=0,col=1)
 
 [layout]
